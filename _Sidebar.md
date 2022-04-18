@@ -1,6 +1,6 @@
 ## 🏠  Home
 
-[Team](https://github.com/bn-tw2020/todo-list/wiki/Team)  
+[Team](https://github.com/nohriter/sidedish/wiki/Team)  
 
 
 ## 💡  Ground Rule
