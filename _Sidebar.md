@@ -16,6 +16,6 @@
 
 ## 📔 Daily Scrum
 
-[2022-04-18]()  
+[2022-04-18](https://github.com/nohriter/sidedish/wiki/04-18)  
 [2022-04-19]()  
 [2022-04-20]()  
