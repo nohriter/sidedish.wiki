@@ -13,7 +13,7 @@
     </thead>
     <tbody>
         <td align = "center"><a href="https://github.com/bukim0329"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/83114018?v=4" /></a></td>
-        <td align = "center"><a href="https://github.com/jthw1005"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/79504043?v=4" /></a></td>
+        <td align = "center"><a href="https://github.com/jthw1005"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/84956036?v=4" /></a></td>
         <td align = "center"><a href="https://github.com/hwicode"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/95541996?v=4" /></a></td>
         <td align = "center"><a href="https://github.com/nohriter"><img height="100px" width="110px" src="https://avatars.githubusercontent.com/u/92966772?v=4" /></a></td>
     </tbody>
