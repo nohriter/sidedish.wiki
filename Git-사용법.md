@@ -75,7 +75,7 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성
 ## 1.4.2. Commit Example
 
 ```
-feat: room DB 기반 작업 추가-#7
+feat: Room DB 기반 작업 추가-#7
 docs: 리드미 파일에 개발자 추가-#24
 ```
 
